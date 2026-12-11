@@ -1,0 +1,245 @@
+[
+  {
+    "id": "itsdangerous-01",
+    "repo_path": "/Users/aryannirmal/Documents/evolve/itsdangerous",
+    "issue_text": "TimestampSigner.unsign raises ValueError instead of BadTimeSignature('Malformed timestamp', payload=value) for far-future timestamps.",
+    "expected_files": [
+      "src/itsdangerous/timed.py"
+    ],
+    "affected_tests": [
+      "tests/test_itsdangerous/test_timed.py"
+    ],
+    "fix_commit": "37f09970fa32a330a6660ded3abdb264086531b5",
+    "test_ref": "672971d66a2ef9f85151e53283113f33d642dabd"
+  },
+  {
+    "id": "itsdangerous-02",
+    "repo_path": "/Users/aryannirmal/Documents/evolve/itsdangerous",
+    "issue_text": "Signer imports hashlib.sha1 eagerly at module import time instead of accessing sha1 lazily.",
+    "expected_files": [
+      "src/itsdangerous/signer.py"
+    ],
+    "affected_tests": [
+      "tests/test_itsdangerous/test_serializer.py"
+    ],
+    "fix_commit": "7f4dcf83a07bb3d53f4e0e65ef1b43327b4cca90"
+  },
+  {
+    "id": "click-01",
+    "repo_path": "/Users/aryannirmal/Documents/evolve/click",
+    "issue_text": "Deprecated command help text is passed through gettext unnecessarily.",
+    "expected_files": [
+      "src/click/core.py"
+    ],
+    "affected_tests": [
+      "tests/test_commands.py"
+    ],
+    "fix_commit": "c4dd0cd968f61d0ee7a163af810bd695ed893ec3"
+  },
+  {
+    "id": "click-02",
+    "repo_path": "/Users/aryannirmal/Documents/evolve/click",
+    "issue_text": "show_envvar output is formatted incorrectly for a sequence of envvars or an empty envvar.",
+    "expected_files": [
+      "src/click/core.py"
+    ],
+    "affected_tests": [
+      "tests/test_options.py"
+    ],
+    "fix_commit": "c53d3732b98c764932e146c007146ad402acb229",
+    "worker_max_steps": 20,
+    "max_failed_attempts": 3
+  },
+  {
+    "id": "click-03",
+    "repo_path": "/Users/aryannirmal/Documents/evolve/click",
+    "issue_text": "CliRunner does not render \\x04 and \\x1a input bytes as ^D and ^Z.",
+    "expected_files": [
+      "src/click/testing.py"
+    ],
+    "affected_tests": [
+      "tests/test_testing.py"
+    ],
+    "fix_commit": "f8c5a8efc17d01a9fb10bba961def4c3215ce369"
+  },
+  {
+    "id": "click-04",
+    "repo_path": "/Users/aryannirmal/Documents/evolve/click",
+    "issue_text": "make_default_short_help abbreviates help text incorrectly when sentences end near max_length.",
+    "expected_files": [
+      "src/click/utils.py"
+    ],
+    "affected_tests": [
+      "tests/test_utils/test_make_default_short_help.py"
+    ],
+    "fix_commit": "f67c2bb6c2f055c1c7a57cd46c3697fc26a7742e"
+  },
+  {
+    "id": "click-05",
+    "repo_path": "/Users/aryannirmal/Documents/evolve/click",
+    "issue_text": "Argument.get_help_record returns None instead of always returning a help record.",
+    "expected_files": [
+      "src/click/core.py"
+    ],
+    "affected_tests": [
+      "tests/test_arguments.py"
+    ],
+    "fix_commit": "05f6fd0df4ecbd104eb7a229f9f185c2484dee69"
+  },
+  {
+    "id": "dotenv-01",
+    "repo_path": "/Users/aryannirmal/Documents/evolve/python-dotenv",
+    "issue_text": "Parser fails to recover properly on CRLF invalid lines.",
+    "expected_files": [
+      "src/dotenv/parser.py"
+    ],
+    "affected_tests": [
+      "tests/test_parser.py"
+    ],
+    "fix_commit": "bad5771ce54fd643538f177aab1465e4375e2039"
+  },
+  {
+    "id": "dotenv-02",
+    "repo_path": "/Users/aryannirmal/Documents/evolve/python-dotenv",
+    "issue_text": "dotenv get CLI exits non-zero instead of 0 for empty string values.",
+    "expected_files": [
+      "src/dotenv/cli.py"
+    ],
+    "affected_tests": [
+      "tests/test_cli.py"
+    ],
+    "fix_commit": "f215c0274dc4c310e5ca5feb4c6bddade25ece21"
+  },
+  {
+    "id": "dotenv-03",
+    "repo_path": "/Users/aryannirmal/Documents/evolve/python-dotenv",
+    "issue_text": "Parser does not strip UTF-8 BOM from .env files.",
+    "expected_files": [
+      "src/dotenv/parser.py"
+    ],
+    "affected_tests": [
+      "tests/test_parser.py"
+    ],
+    "fix_commit": "bca6644d9aedbe287b792b756b3ae3d650cd0d3a"
+  },
+  {
+    "id": "dotenv-04",
+    "repo_path": "/Users/aryannirmal/Documents/evolve/python-dotenv",
+    "issue_text": "Parser mishandles unquoted values containing two spaces.",
+    "expected_files": [
+      "src/dotenv/parser.py"
+    ],
+    "affected_tests": [
+      "tests/test_parser.py"
+    ],
+    "fix_commit": "7b172fe24830bb8fd8cd943b73570e8cd6515ba1"
+  },
+  {
+    "id": "humanize-01",
+    "repo_path": "/Users/aryannirmal/Documents/evolve/humanize",
+    "issue_text": "naturaltime and precisedelta raise OverflowError for far-future dates.",
+    "expected_files": [
+      "src/humanize/time.py"
+    ],
+    "affected_tests": [
+      "tests/test_time.py"
+    ],
+    "fix_commit": "318888db38ac12e5aaf3144546a11b8ebe60555d"
+  },
+  {
+    "id": "humanize-02",
+    "repo_path": "/Users/aryannirmal/Documents/evolve/humanize",
+    "issue_text": "naturaldelta truncates years instead of rounding.",
+    "expected_files": [
+      "src/humanize/time.py"
+    ],
+    "affected_tests": [
+      "tests/test_time.py"
+    ],
+    "fix_commit": "392aef707c0e74341ab4a51420984e9ea6b566c5"
+  },
+  {
+    "id": "humanize-03",
+    "repo_path": "/Users/aryannirmal/Documents/evolve/humanize",
+    "issue_text": "intword() mishandles rounding carry for very large numbers.",
+    "expected_files": [
+      "src/humanize/number.py"
+    ],
+    "affected_tests": [
+      "tests/test_number.py"
+    ],
+    "fix_commit": "ca892b368a535a79cc5e2181d052245b94fd6652"
+  },
+  {
+    "id": "humanize-04",
+    "repo_path": "/Users/aryannirmal/Documents/evolve/humanize",
+    "issue_text": "natural_list fails on general iterables instead of sequences.",
+    "expected_files": [
+      "src/humanize/lists.py"
+    ],
+    "affected_tests": [
+      "tests/test_lists.py"
+    ],
+    "fix_commit": "ffdf407fdfe1a5738159b989eb2df190ed780448"
+  },
+  {
+    "id": "humanize-05",
+    "repo_path": "/Users/aryannirmal/Documents/evolve/humanize",
+    "issue_text": "metric() shows an extra significant digit on rounding carry.",
+    "expected_files": [
+      "src/humanize/number.py"
+    ],
+    "affected_tests": [
+      "tests/test_number.py"
+    ],
+    "fix_commit": "e46732ed235019682b7bfc6c44443e247b332e95"
+  },
+  {
+    "id": "humanize-06",
+    "repo_path": "/Users/aryannirmal/Documents/evolve/humanize",
+    "issue_text": "intcomma overflows for very large Python integers.",
+    "expected_files": [
+      "src/humanize/number.py"
+    ],
+    "affected_tests": [
+      "tests/test_number.py"
+    ],
+    "fix_commit": "984526c02448110a8392dde3f5e26096dfd7c729"
+  },
+  {
+    "id": "packaging-01",
+    "repo_path": "/Users/aryannirmal/Documents/evolve/packaging",
+    "issue_text": "platform_tags() does not recognize iPadOS.",
+    "expected_files": [
+      "src/packaging/tags.py"
+    ],
+    "affected_tests": [
+      "tests/test_tags.py"
+    ],
+    "fix_commit": "17517100c95af0ffb8ad304c1cca77258c35c29b"
+  },
+  {
+    "id": "packaging-02",
+    "repo_path": "/Users/aryannirmal/Documents/evolve/packaging",
+    "issue_text": "Free-threaded wheel tags are generated wrongly when a generic ABI comes first.",
+    "expected_files": [
+      "src/packaging/tags.py"
+    ],
+    "affected_tests": [
+      "tests/test_tags.py"
+    ],
+    "fix_commit": "cf2cdf099375f7e208168cd2d8880699aeef0583"
+  },
+  {
+    "id": "packaging-03",
+    "repo_path": "/Users/aryannirmal/Documents/evolve/packaging",
+    "issue_text": "pylock filename matching matches partial filenames instead of requiring the complete filename.",
+    "expected_files": [
+      "src/packaging/pylock.py"
+    ],
+    "affected_tests": [
+      "tests/test_pylock.py"
+    ],
+    "fix_commit": "ae9d39c13b5f5485b6295eb100b08ef9c3dde852"
+  }
+]
