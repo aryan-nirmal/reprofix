@@ -1,0 +1,52 @@
+=== reprofix Test, Lint & Eval Verification ===
+Date: 2026-12-15
+Machine: Apple M3, 8 GB RAM, macOS 26.4.1 | Python: 3.11.14
+
+
+--- ruff check . (exit=0) ---
+All checks passed!
+
+
+--- pytest -v (exit=0) ---
+============================= test session starts ==============================
+platform darwin -- Python 3.11.14, pytest-9.2.0, pluggy-1.7.0 -- /Users/aryannirmal/.gemini/antigravity/brain/6a6f5083-0c7c-4384-ae0d-655e2d15ca3d/scratch/reprofix/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/aryannirmal/.gemini/antigravity/brain/6a6f5083-0c7c-4384-ae0d-655e2d15ca3d/scratch/reprofix
+plugins: anyio-4.16.0
+collecting ... collected 24 items
+
+tests/test_reprofix.py::test_end_to_end_scout_worker_verifier_ships_and_logs_sqlite PASSED [  4%]
+tests/test_reprofix.py::test_scout_cannot_reproduce_stops_without_editing PASSED [  8%]
+tests/test_reprofix.py::test_toolbox_blocks_unscouted_write_and_path_traversal PASSED [ 12%]
+tests/test_reprofix.py::test_verifier_failing_tests_blocks_ship PASSED   [ 16%]
+tests/test_reprofix.py::test_router_client_calls_local_llm_router_endpoint PASSED [ 20%]
+tests/test_reprofix.py::test_cli_main_returns_nonzero_on_invalid_repo PASSED [ 25%]
+tests/test_reprofix.py::test_extract_json_ignores_trailing_extra_objects PASSED [ 29%]
+tests/test_reprofix.py::test_shipped_run_saves_fix_memory PASSED         [ 33%]
+tests/test_reprofix.py::test_second_run_recalls_first_fix_in_scout_prompt PASSED [ 37%]
+tests/test_reprofix.py::test_no_memory_flag_skips_recall_and_ships PASSED [ 41%]
+tests/test_reprofix.py::test_run_evals_scores_two_scripted_bugs_correctly PASSED [ 45%]
+tests/test_reprofix.py::test_run_evals_writes_results_json_with_required_fields PASSED [ 50%]
+tests/test_reprofix.py::test_scout_runs_run_tests_first PASSED           [ 54%]
+tests/test_reprofix.py::test_worker_rereads_failing_output_before_done PASSED [ 58%]
+tests/test_reprofix.py::test_verifier_lints_only_edited_files PASSED     [ 62%]
+tests/test_reprofix.py::test_router_client_retries_once_on_null_content PASSED [ 66%]
+tests/test_reprofix.py::test_run_evals_marks_invalid_when_before_tests_pass PASSED [ 70%]
+tests/test_reprofix.py::test_worker_escape_hatch_returns_done_after_two_failed_attempts PASSED [ 75%]
+tests/test_reprofix.py::test_summary_excludes_before_passed_from_shipped_count PASSED [ 79%]
+tests/test_reprofix.py::test_run_command_rejects_disallowed_commands PASSED [ 83%]
+tests/test_reprofix.py::test_worker_post_pass_auto_returns_done_after_one_retry PASSED [ 87%]
+tests/test_reprofix.py::test_run_evals_records_router_failure_on_502 PASSED [ 91%]
+tests/test_reprofix.py::test_cli_live_stream_and_replay_view PASSED      [ 95%]
+tests/test_reprofix.py::test_cli_view_missing_run_returns_nonzero PASSED [100%]
+
+============================= 24 passed in 12.10s ==============================
+
+
+--- evals/results.json integrity check ---
+Total cases: 20
+Valid bugs (before_tests FAILED): 18
+Reproduced: 18/20
+Shipped (tests pass after): 15/20 (83.3% of valid)
+Status counts: {'invalid_before_passed': 2, 'shipped': 15, 'error': 3}
+Total cost (INR): ₹20.964363 | Avg shipped fix cost: ₹0.936832 | Avg time: 54.74s

@@ -70,6 +70,8 @@ ruff check .
 python evals/run_evals.py
 ```
 
+Latest verification log ([`benchmarks/2026-12-15-verification.txt`](benchmarks/2026-12-15-verification.txt)): `ruff check .` passed (`All checks passed!`), `pytest -v` passed (`24 passed in 12.10s`), and [`evals/results.json`](evals/results.json) integrity check confirmed `18/20` reproduced, `15/20` shipped (`83.3%` of valid bugs), `₹20.964363` total cost.
+
 ## Limitations
 
 - **Python only:** Target repo discovery, `pytest`, and `ruff` checks support Python repositories only.
